@@ -1,0 +1,54 @@
+# Meshtastic Script Generator for Claude Code
+
+> Claude Code skill that generates ready-to-run Python scripts for Meshtastic mesh network devices. No coding experience required. Describe what you want in plain English, get a complete working script. Scripts run offline after generation.
+
+## Install
+
+```bash
+git clone https://github.com/LoserLab/meshtastic-claude-skill.git
+cp -r meshtastic-claude-skill ~/.claude/skills/meshtastic
+```
+
+Then use `/meshtastic` in Claude Code followed by what you want to create.
+
+## What it generates
+
+- Temperature/sensor alert scripts
+- Message logging to file
+- Auto-responders (keyword triggered)
+- GPS position tracking to CSV
+- Scheduled message broadcasting
+- Battery monitoring with alerts
+- Any custom Meshtastic automation
+
+## Example
+
+```
+/meshtastic I want to get an alert when my cabin temperature drops below 40 degrees
+```
+
+Generates a complete Python script that connects to your Meshtastic device, monitors temperature readings, and sends alerts over the mesh network.
+
+## Pre-built examples
+
+6 ready-to-use scripts in `examples/`: message_logger, temperature_alert, auto_responder, position_tracker, scheduled_broadcaster, battery_monitor.
+
+## Requirements
+
+- Python 3.8+
+- meshtastic Python library (2.0+)
+- Meshtastic device (T-Beam, T-Echo, Heltec, RAK, etc.) connected via USB
+- Internet only needed once (to generate the script)
+
+## Compatibility
+
+Works with all Meshtastic 2.x firmware devices. Scripts generated target the meshtastic Python library API.
+
+## Related
+
+- [SolMesh](https://github.com/LoserLab/solmesh): Send Solana transactions over Meshtastic
+- [BaseMesh](https://github.com/LoserLab/basemesh): Send Base/ETH transactions over Meshtastic
+
+## Author
+
+Created by Heathen. Built in Mirra.
